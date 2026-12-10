@@ -9,5 +9,34 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261210-042555-8239-ErewGoldsteinSICCliffordStabilizer",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "For every prime $d$, let $\\psi\\in\\mathbb{C}^d$ be a normalized pure state that is a Weyl–Heisenberg symmetric informationally complete POVM (SIC-POVM) fiducial. Is $\\psi$ necessarily a Clifford-stabilizer state in the sense of Erew and Goldstein? More precisely, must there exist a finite subgroup $G\\subseteq\\mathcal C'_{1,d}$ of the eigenphase-extended Clifford group such that its common fixed space is exactly the line of $\\psi$,\n$$\\{v\\in\\mathbb C^d:Uv=v\\ \\text{for every }U\\in G\\}=\\mathbb C\\psi?$$",
+          "title": "Erew–Goldstein Conjecture 1 on the stabilizer nature of SIC fiducials",
+          "value": "The conjecture asks whether the extremality of Weyl–Heisenberg SIC fiducials for several magic measures follows from unique stabilization by a finite Clifford subgroup."
+        },
+        "zh": {
+          "statement": "对每个素数 $d$，设 $\\psi\\in\\mathbb C^d$ 是归一化纯态，并且是 Weyl–Heisenberg 对称信息完备正算子值测度（SIC-POVM）的基准态。$\\psi$ 是否必为 Erew 与 Goldstein 意义下的 Clifford 稳定子态？具体而言，是否必存在本征相位扩张 Clifford 群的有限子群 $G\\subseteq\\mathcal C'_{1,d}$，使它的共同固定空间恰好是 $\\psi$ 所张成的一维直线？\n$$\\{v\\in\\mathbb C^d:Uv=v\\ \\text{对每个 }U\\in G\\}=\\mathbb C\\psi.$$",
+          "title": "Erew–Goldstein 猜想 1：SIC 基准态的 Clifford 稳定子性质",
+          "value": "猜想探究 Weyl–Heisenberg SIC 基准态对若干魔性度量的极值性质能否由有限 Clifford 子群的唯一稳定性解释。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Muhammad Erew",
+          "Moshe Goldstein"
+        ],
+        "locator": "§4.5.3, Conjecture 1 (Stabilizer nature of SIC fiducials), p. 69; reiterated in §9, p. 80.",
+        "path": "README.md",
+        "prior_credit": "Erew and Goldstein stated Conjecture 1 in the version dated 26 February 2026. TrureTuring subsequently formalized a refutation at the fixed revision cited above. It excludes a common fixed-space line even for arbitrary subsets of the eigenphase-extended Clifford matrices.",
+        "revision": "c60df85d6f725d6ec38f79ea75011262d2597b2f",
+        "sha256": "c5df945ceec00e6b2fd3ac373d65edac228ff0ea4c432ce10fd6233941b0c394"
+      },
+      "state": "preparing",
+      "target_digest": "1a6b53fa2a7f783aeecc533cf0dd4ddb40032a6fce42fdf8982a739e53032cb0"
+    }
+  }
 }
