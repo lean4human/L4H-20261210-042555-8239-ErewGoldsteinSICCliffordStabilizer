@@ -24,6 +24,30 @@
           "value": "猜想探究 Weyl–Heisenberg SIC 基准态对若干魔性度量的极值性质能否由有限 Clifford 子群的唯一稳定性解释。"
         }
       },
+      "review": {
+        "boundary_cases": "Prime two is included, composite dimensions and d ≤ 1 are outside the specified domain, and normalization excludes the zero vector. The zero displacement is excluded and the trivial subgroup cannot fix only a line in dimension at least two.",
+        "correspondence": {
+          "conclusion": "A finite unitary subgroup contained in the specified eigenphase extension has common pointwise fixed space equal to the complex span of the normalized fiducial.",
+          "correspondence": "The two sides use the same residue indices, normalizer and determinant-one conditions, spectral phases, subgroup closure and exact fixed line. The Lean normalized dot product and nonzero-pair overlap express Definition 14.",
+          "definitions": "The basis, finite Pauli phases, Clifford normalizer, special Clifford matrices, spectral phase set and eigenphase extension correspond to Section 2.1 and Equation (2.28). Definitions 1–5 and pages 25 and 49 specify unique subgroup stabilization.",
+          "hypotheses": "Section 3.4.1 fixes prime local dimension. Definition 14 gives the normalized single-qudit fiducial and equal absolute overlaps for every nonidentity Weyl displacement. Unit scalar phases preserve these overlaps.",
+          "reviewer": "site-review-iFcXa0AhIrHIAFQQRsI1LNs4wDUSQJPjya4wpWf-C_I",
+          "scope": "The target is the positive universal conjecture within the paper’s single-qudit prime-dimension setting. Its refutation is a later result with separate attribution. The related Zauner-type eigenstate conjectures and arbitrary-dimensional existence question are separate.",
+          "source_statement": "Conjecture 1, Section 4.5.3 page 69, states that every SIC-POVM fiducial state is a Clifford-stabilizer state. Section 9 page 80 reiterates it as an open question."
+        },
+        "dependencies": "The manuscript and frozen Target.lean contain the necessary mathematical definitions. The target imports Mathlib. The later proof bridge cites a fixed TrureTuring declaration, with dependency elaboration and proof validation assigned to repository CI.",
+        "domains": "The domain is every natural prime d, an arbitrary complex coordinate vector ψ indexed by ZMod d, matrices indexed on the same residue classes and real overlap norms.",
+        "evidence": {
+          "audit_sha256": "58187d0ec264c885235a372b9dba340ab2ec6f7aa4efd6248471d193ffc0b275",
+          "owner_pull_request": 1,
+          "proposal_sha256": "ce5d51fea7df147ec0074cee958f97c179858f4f5aa374a90aee221e6aebf3bd"
+        },
+        "nonvacuity": "The paper gives small-dimensional SIC examples. The archived refutation also records the normalized qutrit SIC family and the existence of a fiducial without the required fixed line.",
+        "preparer": "site-publication-c60df85d6f725d6ec38f79ea75011262d2597b2f",
+        "reviewer": "site-review-iFcXa0AhIrHIAFQQRsI1LNs4wDUSQJPjya4wpWf-C_I",
+        "source_sha256": "c5df945ceec00e6b2fd3ac373d65edac228ff0ea4c432ce10fd6233941b0c394",
+        "target_digest": "1a6b53fa2a7f783aeecc533cf0dd4ddb40032a6fce42fdf8982a739e53032cb0"
+      },
       "source": {
         "authors": [
           "Muhammad Erew",
@@ -35,7 +59,7 @@
         "revision": "c60df85d6f725d6ec38f79ea75011262d2597b2f",
         "sha256": "c5df945ceec00e6b2fd3ac373d65edac228ff0ea4c432ce10fd6233941b0c394"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "1a6b53fa2a7f783aeecc533cf0dd4ddb40032a6fce42fdf8982a739e53032cb0"
     }
   }
